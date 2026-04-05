@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Wealth Wise - Question 4</title>
+
+    <style>
+      body {
+        background-color: #000000;
+        font-family: "Times New Roman", serif;
+        font-size: 12px;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1 style="color: #59b52f">Wealth Wise</h1>
+
+    <h2>
+      Question 4: Which of these skills is not necessary to understand financial
+      literacy?
+    </h2>
+
+    <h3>a) Understanding taxes.</h3>
+    <h3>b) Knowledge of advanced mathematics.</h3>
+    <h3>c) Debt management.</h3>
+    <h3>d) Investments and retirement plans.</h3>
+
+    <label for="letterInput">Enter Letter:</label>
+    <input type="text" id="letterInput" maxlength="1" required />
+
+    <button onclick="checkAnswer()">Submit</button>
+
+    <p id="result"></p>
+
+    <script>
+      function checkAnswer() {
+        let user_input = document
+          .getElementById("letterInput")
+          .value.toLowerCase();
+
+        if (user_input === "b") {
+          document.getElementById("result").innerHTML = "✅ Right!";
+        } else {
+          document.getElementById("result").innerHTML = "❌ Almost there!";
+        }
+      }
+    </script>
+    <a href="thank you.html"> Click this! </a>
+  </body>
+</html>

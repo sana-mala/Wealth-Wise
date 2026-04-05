@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Wealth Wise - Question 3</title>
+
+    <style>
+      body {
+        background-color: #000000;
+        font-family: "Times New Roman", serif;
+        font-size: 12px;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1 style="color: #59b52f">Wealth Wise</h1>
+
+    <h2>
+      Question 3: If you invest $5642.00 in a savings account that earns 3.2%
+      every year, how much money would you have after seven years?
+    </h2>
+
+    <h3>a) $4977.85</h3>
+    <h3>b) $104,399,661.24</h3>
+    <h3>c) $5642.00</h3>
+    <h3>d) $7033.82</h3>
+
+    <label for="letterInput">Enter Letter:</label>
+    <input type="text" id="letterInput" maxlength="1" required />
+
+    <button onclick="checkAnswer()">Submit</button>
+
+    <p id="result"></p>
+
+    <script>
+      function checkAnswer() {
+        let user_input = document
+          .getElementById("letterInput")
+          .value.toLowerCase();
+
+        if (user_input === "d") {
+          document.getElementById("result").innerHTML = "✅ Right!";
+        } else {
+          document.getElementById("result").innerHTML = "❌ Almost there!";
+        }
+      }
+    </script>
+
+    <a href="question 4.html">Next Question</a>
+  </body>
+</html>

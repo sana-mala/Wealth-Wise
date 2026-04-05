@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Wealth Wise - Question 1</title>
+
+    <style>
+      body {
+        background-color: #000000;
+        font-family: "Times New Roman", serif;
+        font-size: 12px;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1 style="color: #59b52f">Wealth Wise</h1>
+
+    <h2>Question 1: Define the word budget.</h2>
+
+    <h3>a) A plan used to decide how to spend a fixed amount of money.</h3>
+    <h3>b) A place to store money when it is not being used.</h3>
+    <h3>c) A collection of data showing your money-spending trends.</h3>
+    <h3>d) A strategy used by companies to gain more money.</h3>
+
+    <label for="letterInput">Enter Letter:</label>
+    <input type="text" id="letterInput" maxlength="1" required />
+
+    <button onclick="checkAnswer()">Submit</button>
+
+    <p id="result"></p>
+
+    <script>
+      function checkAnswer() {
+        let user_input = document
+          .getElementById("letterInput")
+          .value.toLowerCase();
+
+        if (user_input === "a") {
+          document.getElementById("result").innerHTML = "✅ Right!";
+        } else {
+          document.getElementById("result").innerHTML = "❌ Almost there!";
+        }
+      }
+    </script>
+
+    <a href="question 2.html">Next Question</a>
+  </body>
+</html>
